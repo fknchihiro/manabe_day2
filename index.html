@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0">
+	<title>【真鍋・夏至病】6_19 道端のいし</title>
+<style>
+*{margin:0;padding: 0;font-size: 14px;font-family : 'メイリオ',Meiryo,Osaka,'ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro','ＭＳ Ｐゴシック','MS PGothic',sans-serif;}
+body{width: 100%;margin: 0;padding: 0;background-color: #f7f7f7;position: relative;}
+a{color: #666666;}
+a:hover{color: #CD0000;}
+h1{font-size: 21px;color: #666666;margin: 0px;padding: 0px;border-bottom: 1px solid #CCCCCC;}
+h2{font-size: 16px;color: #666666;margin: 5px;padding: 50px 0 0 0;border-bottom: 1px dotted #CCCCCC;}
+label{transition: all 0.2s;}
+#toggle{display: none;}
+#label_toggle{display: block;width: 100px;text-align: center;padding: 0;border: 2px solid #CD0000;background-color: #FFFFFF;color: #CD0000;border-radius: 15px;position: fixed;top: 10px;right: 10px;z-index: 1005;}
+#label_toggle:hover{background-color:#CD0000;color:#FFFFFF;}
+header{display: block;width: 0px;height: 100%;position: fixed;background-color: #FFFFFF;border-left: 1px solid #CCCCCC;z-index: 2;top: 0;right: 0;overflow-y: auto;overflow-x: hidden;transition: all 0.2s;padding: 50px 0 0 0;box-sizing: border-box;}
+#toggle:checked + header{width: 200px;}
+header label{display: block;width: 180px;margin:0 5px;padding: 5px;border-bottom: 1px dotted #EFEFEF;}
+header label input[type="checkbox"]{margin-right: 5px;}
+label:hover{cursor:pointer;background-color: #EFEFEF;}
+.wrapper{display: block;width: calc(100% - 30px);max-width: 1100px;padding: 30px 15px 100px 15px;margin: 0 AUTO;overflow: hidden;position: relative;background-color: #FFFFFF;}
+/* ログ部分 */
+dl{display: block;margin: 0;padding: 3px;box-sizing: border-box;}
+dl::after{display: block;content: "";clear: both;}
+dt{display: block;font-size: 0.8em;font-weight: bold;float: left;width: 100px;margin: 0;padding: 5px 5px;text-align: right;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;}
+dd{display: block;width: calc(100% - 120px);margin: 0;padding: 2px;float: right;line-height: 1.8em;}
+.zatsudan{width: 95%;margin: 0 0 0 AUTO;background:#f7f7f7;border-left:1px solid #CCCCCC;}
+.other{background-color:#fff7ef;}
+.secret{width: 98%;margin: 0 0 0 AUTO;border-left:3px solid #CCCCCC;}
+.group{background:#f9f9f9;border-left:1px solid #CCCCCC;}
+@media (max-width:480px){
+  dt{display: inline-block;float: none;width: calc(100% - 6px);margin: 0;padding: 3px 0 0 3px;text-align: left;}
+  dd{display: inline-block;width: calc(100% - 6px);padding: 3px;float: none;}
+}
+</style>
+<style>
+.tab_0{background-color:#ebf7ff;border-color:#63b7ff;}
+.tab_0.selected{display: none;}
+
+</style>
+</head>
+<body>
+<label for="toggle" id="label_toggle">表示/非表示</label>
+<input type="checkbox" name="toggle" id="toggle">
+<header>
+<label>▽ 非表示にするタブ</label>
+<label for="main"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="main">メイン</label>
+<label for="zatsudan"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="zatsudan">雑談</label>
+<label for="tab_0"><input type="checkbox" onClick="Hide(this)" class="checkbox" id="tab_0">成長</label>
+</header>
+<div class="wrapper">
+<h1>【真鍋・夏至病】6_19 道端のいし</h1>
+<h2 id="day1">【真鍋・夏至病】6_19 道端のいし</h2>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>【お知らせ】<br>・ハウスルール等を画面上に表示しております。開始前にご一読ください。<br><br>・本卓はKPレス対応シナリオのため、一部の場面でPCの行動が制限されることがあります。（提示される選択肢より行動を決めてもらう等）<br><br>・ダイス結果や選択によりルートが分岐されます。いつもよりもKPへのゴネが効かないシナリオであることをご了承ください。<br><br>・これは全4話のキャンペーンシナリオの2話目です。<br>　最後まで遊ばないと何もわかりません。 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>【キャラ駒について】<br>前回の部屋よりコピーし画面のハウスルール近くに配置しております。<br>お部屋に入られましたら以下作業をお願いします。<br>①PCのキャラ駒を右クリックし、「自分の駒にする」を選択します。<br>②画面上部ボタン「マイキャラクター一覧」を開き、PCの駒があることをご確認ください。<br>③問題無さそうであれば、立ち絵コマ後ろにキャラ駒を隠してください。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>できました！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>えらい～～～ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>さ　今日も張り切ってやっていきましょうね～～～ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>はーーーい！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>準備はよいか　部屋は明るくしたか </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>あかるくした。 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>えらい　今日も困ったらボタン押してもいいからね </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>絶対おしたい </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>是非どうぞ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>インターホン </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗｗｗ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>やったーーー </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>うれしい </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>絶対インターホン押す瞬間ないんだけど登録しといた </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>これで一生遊べるんだ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>源 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>たのしいいいいい </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>昨日出目ヤバかったから洗っといて </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>一昨日だ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>じゃあ大丈夫ならはじめて行くわよ～～～～～！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>おねがいします！！！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd><br><br><br>…<br><br><br><br><br> </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd><br><br><br>…<br><br><br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>親戚の家に泊まることになった。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>この村は、なんとなく、おかしい気がする。<br><br>理由は沢山ある。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>それをひとつずつ、振り返っていこうと思う。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>**********************************<br><br><br><br>「夏に至る病」<br><br><br><br><br>　ふたつめ<br><br>　　　　　道端のいし<br><br><br><br>　作：稀彦 様<br><br><br><br>**********************************<br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>曲よさ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br><br>…<br><br><br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたはこの6月、ほとんどを親戚の家で過ごすことになっていた。<br><br>理由はなんでもいい。<br>未成年であれば両親の仕事の都合であるだろうし、成人しているのであれば、住んでいるアパートが全焼したのかもしれない。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>いやはや全く、世の中、何が起こるかわからないものだから。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>日付で言うならば、6月1日から、6月22日まで。そこそこの期間だ。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたを受け入れたのは叔父だった。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父はのどかな土地――言葉を選ばずに言うとクソ田舎――に平屋の一軒家を建て、そこで独り住んでいる。<br>その一室を、あなたは6月の大半間借りしていた。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父は言う。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「この村、ちょっと変わってるからさ。馴染むまで時間かかるかもねえ」<br><br>「あ、だから、ここにいる間に馴染めきれないかも」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>「無理だな、って思ったら、すぐに逃げるんだよ。」<br><br>「他人の家にまでは入ってこないからさ」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>  </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたはそんな話を聞き流しつつ。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>今日も、梅雨のわりに晴れている空を、縁側から見上げていた。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>今日は、6月19日。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>昨日、6月18日は不可解なことに遭遇した。<br><br>あれをその一言でまとめるのはいかがなものかと思うが、そういう他無いのだから仕方がない。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>今日は平和に過ごしたい。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>と、思うものの。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>なかなか人生は思い通りにいかないのだ。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>あなたは今、曰くつきの森の前にいる。<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父の家の近くに買い物が出来る場所はない。<br>一番近くのコンビニは車を使わないといけない場所にある。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>電波が通じず、スマートフォンが使えないここでは、コンビニに行くことすら娯楽になるのだが、いかんせん遠すぎる。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>スマホ使えないんだ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>……しかし。実は。<br><br>近道があったのだ。<br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>暇すぎるだろそれは流石に </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>近道といっても、道と呼べるのかは微妙なところだ。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ベース弾くことしかできねえ…練習だ練習… </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>いわゆる道路を通るなら、コンビニまでの距離は片道50分ほど。<br>道路ではなく森をつっきる形で直進するのなら、20分ほど、というわけである。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>20分。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>いくら天気が良くとも、森の中は木陰が多く涼しい。木が生えているだけで気温が下がっている気がする。<br>6月になれば夏かと思うほどに暑いものだが、以前通った時はとても涼やかに感じたのだ。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>もうすぐ夏至だ。<br>一年で一番日照時間が長い日を指すらしい。<br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>だからなのか、昨日にくらべ、一気に気温があがった。<br>年号がかわってからの寒暖差はひどいものだ。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>だがそれも、この森には関係ないだろう。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>――そう。以前。この道を発見した時。<br><br>たしか6月、16日くらいのこと。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたはこの道を発見した。<br>近年まれにみる大発見と思えるほどに興奮したかもしれないが、それはさておき。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>このことを、叔父に伝えた。<br>自慢げにだったのかはあなたの性格によるだろう。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>食事の時。茶碗に盛った白米に、明太子をちょいちょい、と乗せながら、ほんのついでといった感じで話題にする </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「そういえばさ」 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>ポーカーフェイスくん </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>たぶんコマをキャラに出来てない </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>このままだとダイス振れないからちっちゃいほう回収しといてくれ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>あれ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>お！！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>OK </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>だんだん近づいてきたみたいになって怖い </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>色も再設定頼む </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>まってくれ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>じぶんを </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>びびった </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>おk </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>戻ってきた </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>色これでいいはず！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>昨日薄いブルーグレーっぽいのじゃなかったっけ？これでOKならそのまま続きどうぞ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>ごめんちがうな </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>こっちか </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>それ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>はあはあ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>すみませ…………… </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>できたできたすみませんありがとうございました </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>よかったよかった　続きどうぞ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「あのコンビニ、片道20分くらいで行く道見つけてさ」もぐ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「へえ～、そんなのあったの？どこ？」もぐ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>もぐもぐ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>飲み込み </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「、途中に森あるじゃないすか。あれ突っ切るんだ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「―――え？」 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ちょっと慣れてきたので敬語が崩れ始めてる真鍋君 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父は、眉を寄せた。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>03_3</dt><dd><br><br>「君、あそこの森を通ったの？」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>どこか非難がましい言い方。咎められたともとれるような。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>それは口に出した叔父もそう思ったようで、すぐに「あ、ごめん。いやな言い方したね」と訂正された。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「？」沢庵つまもうとした箸を止める </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「……ヤバいですか、なんか」叔父の顔うかがう </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「………あー、いや」緩く首を振る </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「あそこの森は、村の人は突き抜けないんだよね。」<br><br>「確かに、突き抜けたら20分くらいでコンビニにはいけそうだけど、それより車で迂回することを選ぶよ」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>（走ればもっと早くつくから、今度から冷たい系のお菓子も俺1人で買ってこれますよ、と得意げに伝えたかった） </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「ちょっと……ね」<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父はそういうと、目をそらした。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「叔父さんあんま車出してくれないじゃないすか……」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>（やべ、俺もヤな言い方） </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「………なんか出ます？もしかして」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「熊とか」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「熊はあんまり聞かないかなあ……その心配はないと思う」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「…………うーんと」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「………あそこの森にはね、お地蔵様があって。」<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「あんまりよくない噂、いや、言い伝えなのかな。まあ、そういうのがあるんだ」<br><br>「だから村の人はそもそも近づかないかな」<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「…へえ？」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「お地蔵様、って良いもんじゃないのか」よくない噂…？ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「普段は別に、なんてことないただの地蔵なんだ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「でも、たまに、笑うらしい」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「はは」叔父の冗談だと思って愛想笑い </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>味噌汁飲む </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「笑ったら走って逃げないといけない、っていうのが言い伝えなんだ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「逃げないと………死んじゃうんだって」<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「……死んじゃった人から聞いたんですかね」半笑い </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「………さあ。小学校の頃、本当に笑い声を聞いた子がいてさ。」<br><br>「あれはかまわれたくて言った嘘じゃあなかった」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「……まあ、信じるかどうかは君に任せるけど。」<br><br>「でも、笑い声が聞こえたら、逃げなね」<br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>声出して笑うんかい！！！！！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>話違ってくるだろ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ミュートしろ！！！ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>□<br>　▶ この件についてもっと詳しく聞く場合、＜交渉系技能＞ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>言いくるめ持ってますね　振れますよ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>すげえ　信用も説得もあるじゃん　無敵か？ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「じゃあもう、フィットチーネグミ食べたい〜とかとろけるプリン食べたい…とか、俺に聞こえよがしに言うのやめてくださいよ」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>コンビニににしかねーだろ、そんなの </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>真鍋、いけます </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「だってせっかく行くんなら、欲しくなっちゃうじゃんか～」にへら </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>叔父マジかわいいんだよな </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>危険思想 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ﾎﾎ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>CCB&lt;=75 【信用】 (1D100&lt;=75) ＞ 29 ＞ 成功</dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「もうちょっとその話　してよ」口の端あげて </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「…………ええ～………」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「一旦信じるから」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「その態度で一旦、ってなんなの？もう………」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「笑ったら逃げる、逃げなきゃ死ぬ、森は突っ切らない」指三本折る </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「うん、うん、うん」合わせて相槌 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「…………」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父は躊躇するように目を伏せた後、ため息交じりに口を開く。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>かわいい </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「……あんまりおもしろい話じゃないから、思い出したくないんだけど。仕方ないなあ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「笑い声を聞いたって子は同級生でね。」<br><br>「ある日森で遊んでいたら、そのお地蔵様を見つけたんだって。」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「待って、」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「ん？」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「飯食い終わった方いい？その話」慌てて </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>吐きたくないです </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「晃は怖がりだなあ……うーん、どうだろう？そこまでショッキングな内容ではないとは思うけど………」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「まあ、よくある怪談話……なのかな。身近にあったことだからあまり笑えないけど」 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ていうか信用振ったのに言いくるめみたいな交渉してしまったな　反省 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>グッ……… </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>まあこの子なら話していいか………という信用を勝ち得たことにしましょう </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>「晃は怖がりだなあ」くそ… </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>この叔父が笑えないとかいうのはちょっと不安なので、急いで残りのご飯を食べ切る </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>「ひどいな～～」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>はあ、ごちそうさま……手を合わせ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>続きどうぞ、と手のひらを出す </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「はい、おそまつさまでした………で、どうする？聞く？」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「はい」神妙 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「はいはい。森でお地蔵様に会ったところの続きからだね」 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>てことは叔父がご飯用意してくれたんか　ありがとうございました　ごちそうさまでした　野菜もっと出して欲しいです </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「その子、言い伝えは聞いていたから………」<br><br>「怖かったんだけど、一応手はあわせないと、と思って。拝むだけだけ拝んだらしい」 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>考えとくね～ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>（あ、自分もやりそ〜〜……と思って聞いている） </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「………それで」<br><br>「その場から離れようとしたら」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>◎03_6_2</dt><dd><br><br>「あはは」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「って。後ろから聞こえたんだ」 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>拝んだくせに笑うな！！！！！！！！！！！！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>人の合掌を笑うな </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「恐ろしくて、足がすくんで動けなくなって」<br><br>「ガタガタ震えてたら、だんだん笑う声が大きくなって、頭がガンガンして」<br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「腕を、掴まれたんだ」<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「反射的に体が動いて、その場から急いで逃げて」<br><br>「家について腕を見たら…………ねえ。よくある話さ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>「腕にはくっきりと、何かの手形が残っていた、ってね」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「はい、これでおしまい。」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>薄目&amp;イ゛……という顔して若干のけぞり叔父の話聞いてる </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「俺が森の話しなかったら、その話知らずに通り続けてたってことかよ」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「あーあーあー…、怖」あの家といい、森といい、曰くつきがやけに多いな </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「そうなるね。だから、これからは気を付けなさいってこと」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「この話はおわりね」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父はそう言うと、席を立った。それ以上話すことはないらしい。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>＜知識＞または＜オカルト＞ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>はあ、とため息 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>CCB&lt;=90 【知識】 (1D100&lt;=90) ＞ 28 ＞ 成功</dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたは、地蔵について知っていることを思い出す。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>お地蔵様は地蔵菩薩が正式名称だ。地蔵菩薩は仏教における菩薩の一尊とされている。<br>地蔵菩薩の役目はお釈迦様がなくなってから弥勒菩薩が登場するまでの間（56億7000万年間）私たち人間を救うことである。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>笑い声をあげることで危険を知らせ、警告をしてくれる、ということなのだろうか。菩薩が。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>…………否。<br><br>親戚の口ぶりでは、地蔵がその同級生を連れ去ろうとしたような。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>＜アイデア＞ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>CCB&lt;=70 【アイデア】 (1D100&lt;=70) ＞ 44 ＞ 成功</dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>………とはいえ、よくある怪談話だ、とあなたは思うだろう。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>先ほど聞いた言い伝え、「逃げないと死ぬ」の部分。<br><br>逃げないと死ぬ、と、なぜわかるのだろうか。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ほんまそれ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>逃げた者は逃げなかった場合どうなるのかは知らないまま。<br>逃げなかった者が死んだなら、言い伝える主人公がいなくなる。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>それよ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>＿＿つまるところ。これはよくある怪談、だ。<br><br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>だから眉唾だと思ったのに </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>叔父が妙に真剣だから呑まれた </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>そう結論づけて、片膝つき立ち上がる </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたはそう結論付け、忠告は聞き流すことにした。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>だって、20分でコンビニにいけるのだ。<br>20分先のコンビニは、強い。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「皿洗い、俺がするから」と席を立った叔父を追いかけた </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>（足の速さは自信あるしさ） </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「本当？ありがとう～」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「じゃあそのうちにニャンコにおやつあげてこよ」 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>ねこいた！！！！！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ねこみつかってた！！！！！！！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>猫　無事帰還しています </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>撫でたい </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｺﾞﾛﾆｬﾝ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>なで……… </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ﾅｵｰ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>自分より年上だが、なんとなく微笑ましく見送る　猫戻ってきてよかった </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「あげすぎると太りますよ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>というのが、6/16の出来事だった。 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>はは </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>喉元を指でなでなで </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>そうして、また今日の話に戻るのだが。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたは森へと足を踏み入れた。20分先のコンビニに行くために。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>＜CON*5＞<br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「走れば13分かな」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>CCB&lt;=13*5 【CON × 5】 (1D100&lt;=65) ＞ 2 ＞ 決定的成功/スペシャル</dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>？？？ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>フッ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>チケット差し上げます </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>やった〜〜〜〜〜wwwwwwww wwwwwwww </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>この卓においてクリチケはでかいぞ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ラベル追加しといてね </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>今日は16日よりも暑い。<br>しかし汗が滲むだけで、先に進むことはできる。 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>やりかたわかる？ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>えらい </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] ct : 1 → 1 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>へへ…鼻こす </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>ジョギング程度の軽い走りで森の道を進む </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>木を避け、葉を踏みつけ、虫を避けながら進む。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>暑い。それでも、木陰があるだけましだが。<br>それでも、暑い。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>夏が来るのだ、当然だ。<br>数日後には日照時間が一番長い日も。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「…、はぁ、っ、…」汗かいてきた </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>みしみし。たったかたったか。<br>あなたの足音が響く。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>たったか嬉しい </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>みしみし。<br><br>ぶーん、<br><br>うわ、虫だ、なんてしていると。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>みしみし </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>目の前に、地蔵が現れた。<br><br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ヤベっっっ </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_4</dt><dd> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>一つ一つ、顔が異なる。<br>しかしどれも平等に、苔むしている。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>手入れがなされていないのは一目瞭然だ。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「あ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>＜目星＞ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>思わず歩調を緩める </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>CCB&lt;=79 【目星】 (1D100&lt;=79) ＞ 19 ＞ 成功</dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>地蔵の一人が、顔を空に向け、手をあわせず、口を開けている。<br><br>まるで笑っているようだと思う。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>□<br>　▶ 通り過ぎる<br>　▶ 手をあわせておく </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>やだ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>どうしよう　手を合わせたから逃げれたのか、手を合わせなかったやつは死んだのか </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ここ私も悩んだ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>どうしよう </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>写真が怖すぎる。 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>まあまあ　ずずいと……… </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>それな </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>真鍋なら合わせそうだな　でも邪神だったら拝んじゃいけないんだ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>他の地蔵に手を合わせたことにしようかな　この怖いやつじゃなくてさあ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>え！？？！！！？どうしよう　 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>叔父の話を読み返してきた </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>笑う地蔵ー人を連れて行く<br>笑い声を聞くー逃げる<br>拝む行為はわらう地蔵にかかってなさそうなきが、する </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>拝んでも拝まなくても笑う地蔵からは逃げなきゃいけないし　 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>拝むか…他の地蔵に向かって…いや…偶像崇拝… </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>でも助かってる子の話なんだよな </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>上を向いて笑う一人の地蔵をなるべく視界から外し、他の地蔵に向かって軽く手を合わせる </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたは地蔵に手をあわせた。<br>日本人ならではの感覚だろうが、なんとなく、そうしたほうがいい気がして。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>合わせた手をゆっくり下ろし、目を開ける </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>ただの怪談だ、と思う頭と裏腹に。<br>身体は、走り出そうとする力を筋肉に伝わらせていくのを感じる </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>走って逃げたい今すぐに </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>満足したころに手を降ろし、地蔵を通り過ぎた。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>通り過ぎた、そこで。<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_7</dt><dd><br><br>「はは」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_8</dt><dd><br><br>声が聞こえた。<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_9</dt><dd><br><br>「ははは」<br><br><br>「あは、はははは！！」<br><br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>いやかも </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_10</dt><dd><br>「あはははは！！！はははははは！！！」<br><br>「はははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははははは！！！！！」<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>笑い声が、後ろから、聞こえた。<br>1/1d4の正気度を失う。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>聞いてた話の500000000倍笑ってんじゃん！！！！！！！？？？？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ボタン押したい気持ち </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>いいよ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>1d100&lt;=56 【正気度ロール】 (1D100&lt;=56) ＞ 52 ＞ 成功</dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] SAN : 56 → 55 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>偉すぎる </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>えらい </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>雰囲気壊したくない気持ちと戦ってる </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>進める準備できたら言って </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ルームマスターしか押せないボタンだって追い出されました </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>泣こうかな </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ちょっとまって </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>絶対に走り出したいので景気付けに押したい </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>仕組みが分かった　次回までに対策しとく<br>押すんだな！？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>おして！！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>本当に最高 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ねえまじ最高 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>幸せなんだけど </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>マジ最高 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>なんでミラーボール仕込んでたことわかったの？？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>げんの生みの親だから </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>マツケンサンバまじ最高最高最高最高最高最高最高最高最高最高最高最高最高最高最高 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとうありがとう </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>このあいだポップアップストアも行ったばかりなんだ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>マジ神 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>この暗い部屋照らすにはこれしかないと思って………… </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗｗｗｗｗ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ぜって〜〜〜〜〜かてる！！！！！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>オレ！！！！！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ごめんこれは押しまくるわ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>最高 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>楽し〜〜〜〜〜！！！！！！！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>次回までに対策しとく </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>素直にマツケンサンバに感涙 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>上様　ありがて～ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>真鍋も微笑んでる </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>スクショ撮っていい？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>2番wwwwwwww wwwwwwww wwwwwwww wwwwwwww </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>取って </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>フル？天才 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>撮った　あとであげる </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>まさかとは思うけど左のapng作ったんじゃないよな </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>これはなんか奇跡的にネットに転がってた </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>踊り子さん </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>おかしいだろ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>わたしもおかしいと思った　こんな都合の良いことがあるわけない </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>スクショありがとう　だいじにするね </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>うん　怖くなくなった？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>進めれますwwwwwwww </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ほんと一陣でよかった </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>このあと押したくなったら全力で呼びかけてください　代理で押すので </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>誇り </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ありがとう　ていうかまた怖くなることあんの2日目?まだ？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>おしてもらお… </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>ではここで、＜POW*5＞を振ってください。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>CCB&lt;=9*5 【POW × 5】 (1D100&lt;=45) ＞ 47 ＞ 失敗</dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>おしい </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ハァハァハァハァ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>クリチケは取っといた方がいいと思います </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>わかった </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>甘んじて失敗受け入れるね </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_11失敗</dt><dd> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>あなたは恐怖に足が竦む。動けない。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>聞いた同級生の話のように。がたがたと震えるだけできない。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>と、そこで。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>腕をつかまれた。誰かに。<br><br>目線を下す。<br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>腕をつかまれた。誰かに。目線を下す。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>これはあの地蔵の手だ。<br>追加で1D3/1d6+2の正気度を失う。<br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>たのむぞ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>1d100&lt;=55 【正気度ロール】 (1D100&lt;=55) ＞ 2 ＞ 成功</dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>え？えらい </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>チケットあげます </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>1D3 (1D3) ＞ 2</dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>ありがたく、拝受 </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] ct : 1 → 2 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>また、強くつかまれたことにより、腕の骨がみしりと悲鳴を上げた。<br>1D2の耐久値を失う。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] SAN : 55 → 53 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>そんなに </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>石だから……… </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>1D2 (1D2) ＞ 2</dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>HP減らしてね </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] HP : 13 → 11 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>泣 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>OK　HPは手当てするか寝たら次の日に１回復します </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「、〜〜〜〜〜ッ゛！」 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>絶対回復させよ後で </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>あなたは手を振り払い、<br><br>一目散に逃げだした。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたは走った。<br><br>恐怖を振り切るように。<br>あの石の像から逃げるように。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「っっは、ｧ！！、あああ！」草や枝が肌を切るのも構わずに走り抜ける </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>後ろから聞こえる笑い声は離れない。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>追いかけてきているのか、なんて、<br><br>考えたくもないのに。<br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>最悪　離れろや </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>真後ろから聞こえ続けるから、<br><br>思わずにはいられない。<br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>陸部の主将やぞ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>手が伸びる。<br>あなたの足を掴む。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>つんのめりながら振り払い、動かし続ける。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_17</dt><dd><br><br>「はは！！！」<br><br><br>「ははははは！！！！！」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_18</dt><dd><br><br>「あはははははははははは！！！！！！！」<br><br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「ッックソ！！！！！」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>草木をかき分け、<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>ただただ、正しいフォームで走ることに意識を集中する<br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>方向も確認せず、<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>（膝を上げて…） </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>虫にぶつかることもいとわず、<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>（肘は高く） </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>走って、<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>（呼吸を止めずに） </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>走って、<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「は、、あ、…！っ……、」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>走って＿＿＿＿＿<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>＿＿＿＿そうして、森を抜けた。<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>＜聞き耳＞ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>短距離でよかった〜〜〜〜〜！！！！！！！ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>CCB&lt;=25 【聞き耳】 (1D100&lt;=25) ＞ 75 ＞ 失敗</dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>低いんですよね </dd></dl>
+<dl style="color:#888888" class="main"><dt>04_21</dt><dd><br><br>「あーあ」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>耳元で、そんな声が聞こえた。 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ヒッ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>振り向いても、誰もいない。<br>1/1D3の正気度を失う。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>1d100&lt;=53 【正気度ロール】 (1D100&lt;=53) ＞ 90 ＞ 失敗</dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>1D3 (1D3) ＞ 2</dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] SAN : 53 → 51 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>ぐらりと視界が歪む </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>叔父<br>「あれ？どうしたの、そんなに汗をかいて」<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>前に向きなおれば、そこは、コンビニの裏であった。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>膝に手をついて、下げていた頭を上げる </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「晃？」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「……」肩で息をしている </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>ふーーーーーーー </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>大きく深呼吸 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>屈伸 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「笑われたから、逃げてきた」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>丁度コンビニに買い物に来ていたという叔父が、冷房の効いた店内でアイスを選びながら言う。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「コンビニに行きたいなら言ってくれればよかったのに。」<br><br>「車くらい出すよ、最近暑くて、いつだってアイスを食べたいからね」<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>行くなら車乗せろバカ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>あ、すんません </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「それにしてもそんなに汗をかいて……」<br><br>「家に帰ったらシャワーを浴びなさい。足も泥だらけじゃないか。」<br><br>「どこを歩いたらそうなるんだか……」<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>□森を抜けてきたことを<br>　▶ 話す<br>　▶ 話さない </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>買い物かごにギャツビーの汗拭きシート投げ込んで、シャツで汗をふく </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「森」だらだらと止まらない汗を手の甲でぬぐう </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「ん？」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「すいませんでした、地蔵に、追いかけられました」ぶっきらぼうに </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>森を抜けたことを正直にいう </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたが森を抜けたことを話すと、叔父は顔をしかめた。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「はあ………君、あんまり人の言うこと聞かないな？」<br><br> </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「いや……」モゴモゴ </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「まったくもう。車出すから、次からは声をかけること。いいね？」<br><br>「たまにあそこで行方不明になる子もいるんだから……死んじゃうって噂はそこから来てるんだよ。」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>「あの子は帰ってこなかった、」<br><br>「だからきっと、笑い声が聞こえても逃げなかったんだ、って」<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「一応今は僕が保護者なんだから。心配させないでよね」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「…居候の身で、我儘いえるタイプじゃないもんで」目逸らし </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「そういうのはいいの。」<br><br>「ほら……そんなに汗をかいて。暑かったんだろ？アイス何にする？」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「ピノ」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「はいはい、普通の？それとも限定の味？」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>え〜〜〜…と棚を覗き込む<br>ラズベリーチーズケーキ…うまそ… </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「限定のやつお願いします」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「はーい」かごに突っ込む </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父とアイスを見ていれば、あなたの動悸も収まってくるだろう。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>ふうと息を吐けば、なんだかおなかが減ってきた気もする。<br>当初の予定通り、あなたも欲しいもの、お菓子やジュースを買うといい。 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「グミ買わないんすか」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「あ、忘れてた。グミグミ～」お菓子コーナーに向かう </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>いつもは無視する、やたらテンションの高い店内放送が、あの笑い声の残響をかき消してくれるように感じて聞き入ってしまう </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>おじ、グミにのってくれて、ほんまにありがとう </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「はぁ……」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「今日はハリボーにしようかな～………晃は他にいいの？」 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>合宿免許ワオ！！！！！！！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗｗ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「え〜〜〜〜〜…」 </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「、じゃあ…」おず… </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>「いや、いいよ」バイト代までもらってるのに悪いし </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「ふーん？じゃあオッケーかな、会計しよっか」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>あなたたちはレジに並ぶ。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>「あ、いいな～ホットスナック。買って帰ろうかな」<br><br>「ほらあの、からあげとか」 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>叔父が笑顔で指をさす。<br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>暑い今の時期。<br><br>しかし叔父は半袖ではなく、七分丈のシャツを着ていた。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>指をさしたことで服がまくれた。<br><br>腕が見えた。<br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>　なに </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>そこには。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>くっきりと、子供サイズの手形が残っている。<br><br><br> </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>実体験！？？！！！？ </dd></dl>
+<dl style="color:#888888" class="main"><dt>◇END2_1</dt><dd><br><br>「あーあ」<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>見られたことに気づいたのか、叔父が、落胆したような声を出す。 </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br>そしてまくれ上がった袖をそっと伸ばし。<br><br>あなたの、腕を見た。<br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>◇END2_2</dt><dd><br><br><br>「嫌なこと思い出した」<br><br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>**********************************<br><br><br><br>「夏に至る病」2話<br>  6/19：道端のいし<br><br><br>　　END2 「意思」<br><br><br><br>********************************** </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>**********************************<br><br><br>生還報酬　SAN+1D6<br><br>後遺症　　手形<br>どちらかの腕にくっきりと残された子供サイズの手形。<br>なぜか、まったく、消えてくれない。<br><br><br>********************************** </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>おじまじ何こいつおい </dd></dl>
+<dl style="color:#888888" class="main"><dt>▼</dt><dd>これは不可解な出来事のうちの一つだ。これだけで何かがわかるわけがない。<br><br><br>「逃げ水駆け足」へ続く。 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd><br><br>…<br><br><br> </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ということで2話おわり！！！おめでとう！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>うおおおおおおおおおおおお </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>叔父の好感度が毎回上がって地まで下がるの学習しない自分がやばい </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>SAN報酬貰いな </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>1D6  (1D6) ＞ 6</dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>えらすぎ </dd></dl>
+<dl style="color:#5f8ea5" class="main"><dt>真鍋 晃</dt><dd>ッシャ！！！！！！！ </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] SAN : 51 → 57 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>ピノの個数分回復 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>そうかもｗｗｗｗｗｗｗｗｗｗｗ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>星ピノあるか幸運振ろっか </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>いや〜〜〜〜〜！！！！！！！慣れてきたぞ〜〜〜〜〜！！！！！！！！！！！！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ふる！！！！！！！なんで真鍋星欲しがってんのバレた? </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ﾝﾌ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>CCB&lt;=45 【幸運】 (1D100&lt;=45) ＞ 56 ＞ 失敗</dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>なかった…………… </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>「なかった」 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>「ないねえ」 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>「今日はある気がしたんだけどな」 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>もぐもぐ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>「また次のお楽しみだね」 </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>「…………」信用していいのか疑わしくなってきたな…という目 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ということで手形をお持ち帰りいただくことになりました　おめでとうございます </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>夜寝て朝起きて面倒見て見られてるうちにまた警戒心失うんだろうな </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ﾁｮﾛ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>「…………」左腕 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>2話はさくさくだったな　1話は人との対話が多かったから </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>上様のおかげで力強く走れた </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｗｗｗｗ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>上様も喜んでおられるよきっと </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>唯一の頑張り </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>上様がいるのでビビりつつも進む力を得た　サクサクありがとう </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>楽しい </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>真鍋のモノローグとの掛け合い毎回気持ちよくしてくれてありがとうLOVE </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>伝わった　ありがとうご協力 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>RPがすき </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>RPもたくさんしてくれるの楽し〜〜〜〜〜♬話しかけまくっちゃうしよ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>えーへへへへ　うれしいな　だってよ真鍋 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>かっこいいのよ </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>（自分に言われたと思ってない） </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>「聞かせてよ」でにや、って笑うの年相応ですごいかわいいし </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>うれしいね　真鍋 </dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>CON × 5　２C </dd></dl>
+<dl style="color:#5f8ea5" class="zatsudan"><dt>真鍋 晃</dt><dd>照れて縁側に行った </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>かわいい </dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>CCB&lt;=13*5 【CON × 5】 (1D100&lt;=65) ＞ 62 ＞ 成功</dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>CCB&lt;=13*5 【CON × 5】 (1D100&lt;=65) ＞ 29 ＞ 成功</dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>CONの成長はないので好きな技能成長かSAN1d3回復<br>SANのほうがいいんじゃないかなあ…… </dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>おすすめ </dd></dl>
+<dl style="color:#ff75d3" class="group tab_0"><dt>ぽるた</dt><dd>フフフ　すんません </dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>1D3 (1D3) ＞ 3</dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>えらすぎ音頭 </dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>2回振っていいんすか　だめすか </dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>1回です　だめです </dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>KPを誘惑するな </dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>あざした………（直角お辞儀） </dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>えらいね………（なでり） </dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>びっくり目 </dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>「おお……」わぁ…… </dd></dl>
+<dl style="color:#5f8ea5" class="group tab_0"><dt>真鍋 晃</dt><dd>ぎこちなく会釈して静かに退出 </dd></dl>
+<dl style="color:#888888" class="group tab_0"><dt>▼</dt><dd>かわいい </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>SAN+３しといてね </dd></dl>
+<dl style="color:#888888" class="main"><dt>system</dt><dd>[ 真鍋 晃 ] SAN : 57 → 60 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>よしよし……… </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>勝てるかもしんねえ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>そうかも </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>毎話叔父への不信感募るのに同時に友好度も上がって懐いてしまうから意味不明 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ｵﾎﾎﾎ…… </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>次からロストの可能性ありになるのでがんばってほしい </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>三話も牙剥き出し警戒心強めで行きたいが </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>頑張る　えっ次九月？？？？？？？？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>やばいよこの怒りが消えてしまう </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>9月の予定すね………全然来週土日日中とか空いてるから繰り上げてもいいんだけど </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>叔父の追体験してるとしたら、生き残ってる叔父を見習ったらいいのかもしれないけどなあ　わからんな　 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>まだ全然全貌は見えてこないね～～～ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>来週日曜なら空いて…でも、2話分できる時間はないな…てか出張前じゃん！？ゆっくりしてほしい </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>とりあえず出目を落ち着かせることに集中だ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>出張は来週月から </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>あっそうか！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>26に行って28に帰って来る </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>予定通りで大丈夫？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>大丈夫！！！！！たのしみにまつ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>OK～～～～ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>どうなるかな　わくわく </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>気をつけていってきてね…できる限り目一杯楽しんでね…仕事以外の部分を… </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>SAN値大削れしないようにがんばろ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>仲良しの後輩と行くから早めに秋田立って遊んで来る予定 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>あ！！！！！よさそう！！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>薬研の傘の子？？？？ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>↑適当言っています </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>薬研の傘の子じゃない！わたしにやたら懐いてるゴールデンレトリバーの赤ちゃんみたいな子 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>薬研の傘の子はこないだもずが言ってた職場紹介してくれた、って言ってた共通の友達 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>あっ　なんか　わかるような（ついったーの記憶…） </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>薬研の傘の子、いたwwwww </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>そこのつながりでした　実は<br>もずも山姥切国広の傘作ってもらってた </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>作ってくれるこなんだ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>実行力と行動力の塊 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>おもしれー女 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>そう　そんなエネルギッシュな子なので安心してもずを送り出せます </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ちゃんとめんどうみてね…！！！！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>おねがいしとく </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>誰すぎる </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>それはそう（それはそう） </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>こんにちは　ぽるたです </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>（誰………？） </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>さようなら </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>草 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>0時になる　開くか </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>はーい </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>すきなところ発表ドラゴンしよ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>は？ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>銀髪の人相悪いベーシスト（概念） </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>丸顔丸目のツインテール女 </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>「おそまつさまでした」←すき　作ってくれたんだというのもわかる　<br><br>「晃は怖がり」←そもそも名前呼び（親戚だから苗字では呼ばないが）良い　子供扱いありがとう<br><br>しきりにわがまま言ってもいいんだよ…してくるの、ありがと〜〜〜〜〜ってなる　真鍋はわがまま言わないので </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>普通に私の性癖露呈して終わった </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>うん、何してんのかなあって思って見てた<br>でも銀髪ベーシストを好いてくれてありがとう </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ツインテールは発表する必要ない前提知識すぎる　やり直し </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>ツインテール猗窩座一生卒業できない </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>0時になった　おわり！！！！ </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>チケット2枚も握りしめられてえらい　手形ついてるけど </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>次部屋は近くなったら案内します！！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>絶対つかうぞ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>ありがとうございます！ありがとうございます！ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>くれてやるよ　アザの一つや二つ </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>将来的に何か困るんだろうか　こまるかもな </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>不貞を疑われそう </dd></dl>
+<dl style="color:#ff75d3" class="zatsudan"><dt>ぽるた</dt><dd>おやすみなさい😴 </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>不貞て </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>さあ　楽しみにしててね </dd></dl>
+<dl style="color:#888888" class="zatsudan"><dt>▼</dt><dd>おやすみ～～～～～！ </dd></dl>
+
+</div>
+<footer></footer>
+
+<script>
+const Hide = (checkbox) => {
+  const elmntTarget = document.getElementsByClassName(checkbox.id)
+  for (let intCount = 0; intCount < elmntTarget.length; intCount++) {
+    const message = elmntTarget[intCount]
+    const contexts = message.className.split(' ')
+    let elmntChecked = checkbox.checked
+    contexts.forEach((context) => {
+      const contextCheckbox = document.getElementById(context)
+      if (contextCheckbox) {
+        elmntChecked &= contextCheckbox.checked
+      }
+    })
+    message.style.display = elmntChecked ? 'none' : ''
+  }
+}
+</script>
+</body>
+</html>
